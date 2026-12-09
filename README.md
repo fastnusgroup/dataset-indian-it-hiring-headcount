@@ -1,5 +1,7 @@
 # Indian IT headcount, revenue and revenue per employee, FY2019-20 to September 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25006596.svg)](https://doi.org/10.5281/zenodo.25006596)
+
 Data behind the FastNus Group Research report **[Indian IT never stopped hiring. Its top five have added no net jobs since FY23](https://fastnusgroup.com/research/indian-it-hiring-headcount/)**, published 2026-12-02 (data as of 1 December 2026).
 
 Year-end headcount and full-year US dollar revenue for TCS, Infosys, HCLTech, Wipro and Tech Mahindra from FY2019-20 to FY2025-26, built from the firms' fourth-quarter results releases, fact sheets and data sheets. combined.csv sums the five and adds net additions, growth rates and revenue per average employee in nominal dollars and at FY2025-26 US prices (deflated with the average US CPI-U for April to March). by_firm.csv holds the same measures for each firm and marks the three revenue values derived from a stated growth rate. latest_quarter.csv gives headcount at 31 March and 30 September 2026 and the latest attrition rate with its definition. projection.csv gives the central call and 80% range for combined headcount at 31 March 2027 and 2028. Wipro revenue is IT services segment revenue. Headcount is in people; revenue in USD million; revenue per employee in USD.
@@ -68,6 +70,4 @@ Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and ad
 
 ## How to cite
 
-FastNus Group Research (2026). *Indian IT headcount, revenue and revenue per employee, FY2019-20 to September 2026*. FastNus Group. https://fastnusgroup.com/research/indian-it-hiring-headcount/
-
-The DOI for each version is shown on the Zenodo badge once the release is archived.
+FastNus Group Research (2026). *Indian IT headcount, revenue and revenue per employee, FY2019-20 to September 2026* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25006596
