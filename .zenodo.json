@@ -1,0 +1,35 @@
+{
+  "title": "Indian IT headcount, revenue and revenue per employee, FY2019-20 to September 2026",
+  "upload_type": "dataset",
+  "description": "<p>Year-end headcount and full-year US dollar revenue for TCS, Infosys, HCLTech, Wipro and Tech Mahindra from FY2019-20 to FY2025-26, built from the firms&#x27; fourth-quarter results releases, fact sheets and data sheets. combined.csv sums the five and adds net additions, growth rates and revenue per average employee in nominal dollars and at FY2025-26 US prices (deflated with the average US CPI-U for April to March). by_firm.csv holds the same measures for each firm and marks the three revenue values derived from a stated growth rate. latest_quarter.csv gives headcount at 31 March and 30 September 2026 and the latest attrition rate with its definition. projection.csv gives the central call and 80% range for combined headcount at 31 March 2027 and 2028. Wipro revenue is IT services segment revenue. Headcount is in people; revenue in USD million; revenue per employee in USD.</p><p>Files:</p><ul><li><code>combined.csv</code>: Five firms combined, by year</li><li><code>by_firm.csv</code>: Headcount and revenue by firm and year</li><li><code>latest_quarter.csv</code>: Headcount and attrition, March and September 2026</li><li><code>projection.csv</code>: Combined headcount, actual and projected</li></ul><p>This dataset accompanies the FastNus Group Research report <a href=\"https://fastnusgroup.com/research/indian-it-hiring-headcount/\">Indian IT never stopped hiring. Its top five have added no net jobs since FY23</a>, where the method and every source are set out.</p>",
+  "creators": [
+    {
+      "name": "FastNus Group Research",
+      "affiliation": "FastNus Group"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Indian IT",
+    "IT hiring",
+    "headcount",
+    "attrition",
+    "revenue per employee",
+    "TCS",
+    "Infosys",
+    "HCLTech",
+    "Wipro",
+    "Tech Mahindra"
+  ],
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://fastnusgroup.com/research/indian-it-hiring-headcount/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report",
+      "scheme": "url"
+    }
+  ]
+}

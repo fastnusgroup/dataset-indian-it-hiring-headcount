@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Indian IT headcount, revenue and revenue per employee, FY2019-20 to September 2026"
+authors:
+  - name: "FastNus Group Research"
+license: CC-BY-4.0
+url: "https://fastnusgroup.com/research/indian-it-hiring-headcount/"
+version: "1.0.0"
+date-released: "2026-12-02"
+keywords:
+  - "Indian IT"
+  - "IT hiring"
+  - "headcount"
+  - "attrition"
+  - "revenue per employee"
+  - "TCS"
+  - "Infosys"
+  - "HCLTech"
+  - "Wipro"
+  - "Tech Mahindra"
